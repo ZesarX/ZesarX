@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vista Previa de Perfil GitHub - ZesarX</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.2.0/github-markdown-dark.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      background-color: #02040a;
+      background-image: 
+        radial-gradient(circle at 50% 20%, #0b1329 0%, #050917 50%, #02040a 100%),
+        radial-gradient(2px 2px at 40px 60px, #fff, rgba(0,0,0,0)),
+        radial-gradient(2px 2px at 150px 180px, #38bdf8, rgba(0,0,0,0)),
+        radial-gradient(2px 2px at 280px 80px, #a855f7, rgba(0,0,0,0)),
+        radial-gradient(2px 2px at 420px 300px, #fff, rgba(0,0,0,0)),
+        radial-gradient(2px 2px at 700px 120px, #00f0ff, rgba(0,0,0,0)),
+        radial-gradient(2px 2px at 900px 250px, #fff, rgba(0,0,0,0)),
+        radial-gradient(2px 2px at 1100px 90px, #38bdf8, rgba(0,0,0,0));
+      background-repeat: repeat;
+      background-size: 100% 100%, 350px 350px, 400px 400px, 300px 300px, 500px 500px, 450px 450px, 380px 380px, 420px 420px;
+      color: #c9d1d9;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      margin: 0;
+      padding: 30px 15px;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 1040px;
+      width: 100%;
+      background: rgba(7, 12, 26, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: 35px;
+      border: 1px solid #1e293b;
+      border-radius: 16px;
+      box-shadow: 0 0 40px rgba(0, 240, 255, 0.15), 0 20px 50px rgba(0,0,0,0.8);
+    }
+    .header-bar {
+      background: #090e1a;
+      padding: 12px 18px;
+      margin-bottom: 25px;
+      border-radius: 10px;
+      border: 1px solid #00f0ff40;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'Fira Code', monospace;
+      font-size: 13px;
+      color: #00f0ff;
+    }
+    .markdown-body {
+      background: transparent !important;
+      color: #e2e8f0;
+    }
+    .markdown-body pre {
+      background-color: #070c1a !important;
+      border: 1px solid #1e293b !important;
+      border-radius: 8px !important;
+    }
+    .markdown-body blockquote {
+      background-color: #090e1a !important;
+      border-left: 4px solid #00f0ff !important;
+      color: #94a3b8 !important;
+      border-radius: 4px;
+      padding: 12px 18px;
+    }
+    .markdown-body table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #1e293b;
+    }
+    .markdown-body table th {
+      background: #0d1527 !important;
+      color: #00f0ff !important;
+      border: 1px solid #1e293b !important;
+      padding: 10px 16px;
+      font-family: 'Fira Code', monospace;
+    }
+    .markdown-body table td {
+      border: 1px solid #1e293b !important;
+      padding: 10px 16px;
+      background: rgba(7, 12, 26, 0.6) !important;
+    }
+    .markdown-body table tr:nth-child(2n) td {
+      background: rgba(11, 19, 41, 0.7) !important;
+    }
+    .markdown-body img[align="right"] {
+      margin-left: 25px;
+      margin-bottom: 20px;
+      filter: drop-shadow(0 0 25px rgba(0, 240, 255, 0.35));
+      transition: transform 0.3s ease, filter 0.3s ease;
+    }
+    .markdown-body img[align="right"]:hover {
+      transform: scale(1.03);
+      filter: drop-shadow(0 0 35px rgba(0, 240, 255, 0.6));
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header-bar">
+      <span>🌌 Vista Previa de Perfil ZesarX (Fondo Galáctico &amp; Modo Oscuro)</span>
+      <span>● OPERATIVO</span>
+    </div>
+    <div id="content" class="markdown-body"></div>
+  </div>
+
+  <script>
+    fetch('./README.md')
+      .then(res => res.text())
+      .then(text => {
+        document.getElementById('content').innerHTML = marked.parse(text);
+      })
+      .catch(err => {
+        document.getElementById('content').innerHTML = "<p>Cargando vista previa...</p>";
+      });
+  </script>
+</body>
+</html>
